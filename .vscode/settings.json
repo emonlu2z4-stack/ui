@@ -1,0 +1,10 @@
+{
+  "dart.flutterSdkPath": "C:\\flutter",
+  "terminal.integrated.env.windows": {
+    "ANDROID_HOME": "C:\\Users\\emonm\\AppData\\Local\\Android\\Sdk",
+    "PATH": "C:\\flutter\\bin;C:\\Users\\emonm\\AppData\\Local\\Android\\Sdk\\platform-tools;${env:PATH}"
+  },
+  "cmake.sourceDirectory": "C:/Users/emonm/OneDrive/Desktop/ui/linux",
+  "emulator.emulatorPath": "C:\\Users\\emonm\\AppData\\Local\\Android\\Sdk\\emulator",
+  "emulator.emulatorPathWindows": "C:\\Users\\emonm\\AppData\\Local\\Android\\Sdk\\emulator"
+}
